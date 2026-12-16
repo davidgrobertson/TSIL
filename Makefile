@@ -19,7 +19,7 @@
 # GNU C Compiler:
 # ===============
  CC		= gcc
- TSIL_OPT	= -O3 -funroll-loops
+ TSIL_OPT	= -std=c99 -O3 -funroll-loops
 #
 # Intel C compiler:
 # =================
